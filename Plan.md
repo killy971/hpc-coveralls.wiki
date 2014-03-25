@@ -14,7 +14,7 @@
       - hpc-coveralls cabal-test
     - after-script:
       - hpc-coveralls send test-all
-  - replace curl call with haskell call to libcurl
+  - replace curl call with haskell call to libcurl (see [this search result](https://github.com/search?q=network.curl+extension%3Ahs&type=Code&ref=advsearch&l=))
   - submit to hackage
 - 0.3.x?
   - if coveralls.io adds support for partial line coverage,
