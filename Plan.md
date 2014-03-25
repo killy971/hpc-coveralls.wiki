@@ -1,5 +1,6 @@
 - change version number to x.y.z scheme (see http://semver.org/)
 - add module descriptions
+- change maintainer to: Guillaume Nargeot <guillaume+hackage@nargeot.com>
 - add usage section, based on README (see docs/src/Data-Aeson.html for syntax)
 - check if possible to restrict export while still being able to test non-exported functions
 - add CHANGELOG.md
