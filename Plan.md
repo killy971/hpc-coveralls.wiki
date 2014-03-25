@@ -1,0 +1,17 @@
+- change version number to x.y.z scheme
+- create branch 0.1 and tag 0.1.0
+- add CHANGELOG.md
+- 0.2.x plan:
+  - replace curl call with haskell script
+  - submit to hackage
+  - simplified setup:
+    - before_install:
+      - cabal install hpc-coveralls 0.2.0
+    - script:
+      - (...)
+      - hpc-coveralls cabal-test
+    - after-script:
+      - hpc-coveralls send test-all
+- 0.3.x?
+  - if coveralls.io adds support for partial line coverage,
+    make the necessary changes to hpc-coveralls
