@@ -1,9 +1,10 @@
-- change version number to x.y.z scheme
-- create branch 0.1 and tag 0.1.0
+- change version number to x.y.z scheme (see http://semver.org/)
+- add module descriptions
+- add usage section, based on README (see docs/src/Data-Aeson.html for syntax)
+- check if possible to restrict export while still being able to test non-exported functions
 - add CHANGELOG.md
+- create branch 0.1 (?) and tag 0.1.0
 - 0.2.x plan:
-  - replace curl call with haskell script
-  - submit to hackage
   - simplified setup:
     - before_install:
       - cabal install hpc-coveralls 0.2.0
@@ -12,6 +13,8 @@
       - hpc-coveralls cabal-test
     - after-script:
       - hpc-coveralls send test-all
+  - replace curl call with haskell call to libcurl
+  - submit to hackage
 - 0.3.x?
   - if coveralls.io adds support for partial line coverage,
     make the necessary changes to hpc-coveralls
