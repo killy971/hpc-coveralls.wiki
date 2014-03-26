@@ -1,6 +1,4 @@
-- change version number to x.y.z scheme (see http://semver.org/)
 - add module descriptions
-- change maintainer to: Guillaume Nargeot <guillaume+hackage@nargeot.com>
 - add usage section, based on README (see docs/src/Data-Aeson.html for syntax)
 - check if possible to restrict export while still being able to test non-exported functions
 - add CHANGELOG.md
@@ -14,7 +12,6 @@
       - hpc-coveralls cabal-test
     - after-script:
       - hpc-coveralls send test-all
-  - replace curl call with haskell call to libcurl (see [this search result](https://github.com/search?q=network.curl+extension%3Ahs&type=Code&ref=advsearch&l=))
   - submit to hackage
 - 0.3.x?
   - if coveralls.io adds support for partial line coverage,
