@@ -1,18 +1,9 @@
-- add module descriptions
-- add usage section, based on README (see docs/src/Data-Aeson.html for syntax)
+- prevent double compilation (if needed)
+- add more details to module descriptions
+  - add usage section, based on README (see docs/src/Data-Aeson.html for syntax)
 - check if possible to restrict export while still being able to test non-exported functions
 - add CHANGELOG.md
 - create branch 0.1 (?) and tag 0.1.0
-- 0.2.x plan:
-  - simplified setup:
-    - before_install:
-      - cabal install hpc-coveralls 0.2.0
-    - script:
-      - (...)
-      - hpc-coveralls cabal-test
-    - after-script:
-      - hpc-coveralls send test-all
-  - submit to hackage
-- 0.3.x?
-  - if coveralls.io adds support for partial line coverage,
-    make the necessary changes to hpc-coveralls
+- submit to hackage
+- 0.2.x
+  - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
