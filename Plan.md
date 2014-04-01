@@ -1,4 +1,4 @@
-- 0.2.x
+- 0.2
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
   - additional CI services support
@@ -6,4 +6,5 @@
   - (maybe) add support for .hpc-coveralls configuration file
     - configure list of test output patterns for run-cabal-test
   - add CHANGELOG.md
+- 0.x
   - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
