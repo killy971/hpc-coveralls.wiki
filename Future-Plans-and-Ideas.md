@@ -9,3 +9,5 @@
   - add CHANGELOG.md
 - 0.x
   - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
+
+- submit to Stackage
