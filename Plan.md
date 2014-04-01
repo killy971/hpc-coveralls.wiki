@@ -5,6 +5,7 @@
   - add options for (non-)verbose output, etc.
   - (maybe) add support for .hpc-coveralls configuration file
     - configure list of test output patterns for run-cabal-test
+  - improve hackage documentation format
   - add CHANGELOG.md
 - 0.x
   - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
