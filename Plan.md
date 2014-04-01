@@ -1,5 +1,4 @@
 - 0.2.x
-  - fix documentation (modules doc didn't get generated on Hackage. why?)
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
   - additional CI services support
