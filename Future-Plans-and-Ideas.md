@@ -1,4 +1,5 @@
 - 0.2
+  - parse and display response from coveralls.io
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
   - additional CI services support
