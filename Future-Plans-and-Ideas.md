@@ -1,8 +1,8 @@
 - 0.2
+  - :white_check_mark: additional CI services support
   - parse and display response from coveralls.io
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
-  - additional CI services support
   - add options for (non-)verbose output, etc.
   - (maybe) add support for .hpc-coveralls configuration file
     - configure list of test output patterns for run-cabal-test
