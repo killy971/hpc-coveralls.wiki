@@ -1,7 +1,7 @@
 - 0.2
   - :white_check_mark: additional CI services support
   - :white_check_mark: bug fix for mix file discovery
-  - parse and display response from coveralls.io
+  - :construction: parse and display response from coveralls.io
   - add CHANGELOG.md
 - 0.3
   - add options for (non-)verbose output, etc.
