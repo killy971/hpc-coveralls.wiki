@@ -4,3 +4,4 @@ Confirm:
 - `hlint src/ test/` succeeds
 - `version` in `hpc-coveralls.cabal` is up to date
 - `cabal check` produces no warnings
+- [README.md](https://github.com/guillaume-nargeot/hpc-coveralls/blob/master/README.md) is up to date
