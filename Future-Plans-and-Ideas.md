@@ -1,6 +1,7 @@
 - 0.2
   - :white_check_mark: additional CI services support
   - parse and display response from coveralls.io
+  - test with multiple GHC versions
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
   - add options for (non-)verbose output, etc.
