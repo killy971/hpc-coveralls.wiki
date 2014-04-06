@@ -1,3 +1,5 @@
+Update description to suggest installing a fixed version (ex.: `cabal install hpc-coveralls-0.1.2`) as there might be breaking changes in the future.
+
 - 0.2
   - :white_check_mark: additional CI services support
   - :white_check_mark: bug fix for mix file discovery
