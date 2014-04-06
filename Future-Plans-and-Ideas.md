@@ -1,8 +1,8 @@
 - 0.2
   - :white_check_mark: additional CI services support
   - :white_check_mark: bug fix for mix file discovery
-  - :construction: parse and display response from coveralls.io
-  - :construction: add CHANGELOG.md
+  - :white_check_mark: parse and display response from coveralls.io
+  - :white_check_mark: add CHANGELOG.md
 - 0.3
   - add options for (non-)verbose output, etc.
   - test with multiple GHC versions
