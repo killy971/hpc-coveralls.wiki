@@ -5,6 +5,7 @@
   - :white_check_mark: bug fix for mix file discovery
   - :white_check_mark: parse and display response from coveralls.io
   - :white_check_mark: add CHANGELOG.md
+  - :white_check_mark: return with non-zero exit code when the tix file is not found (fix https://github.com/guillaume-nargeot/hpc-coveralls/issues/7)
 - 0.3
   - add options for (non-)verbose output, etc.
   - test with multiple GHC versions
