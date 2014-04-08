@@ -6,9 +6,9 @@
   - :white_check_mark: parse and display response from coveralls.io
   - :white_check_mark: add CHANGELOG.md
   - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
+  - :white_check_mark: test with   both GHC 7.4.2 and 7.6.3
 - 0.3
   - add options for (non-)verbose output, etc.
-  - test with multiple GHC versions
   - test with QuickCheck
   - prevent double compilation (use hpc-coveralls dependency for test suite)
   - check if possible to restrict export while still being able to test non-exported functions
