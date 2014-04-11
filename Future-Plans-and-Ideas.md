@@ -9,6 +9,7 @@
   - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
   - :white_check_mark: introduce a command line argument to specify a custom cabal executable name (issue [#8](https://github.com/guillaume-nargeot/hpc-coveralls/issues/8))
   - :white_check_mark: test with   both GHC 7.4.2 and 7.6.3
+  - use https://github.com/hvr/multi-ghc-travis
 - 0.3
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
