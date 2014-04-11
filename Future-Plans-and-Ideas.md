@@ -5,6 +5,7 @@
   - :white_check_mark: bug fix for mix file discovery
   - :white_check_mark: parse and display response from coveralls.io
   - :white_check_mark: add CHANGELOG.md
+  - :white_check_mark: Introduced a command line argument to exclude files located under a given folder from the coverage report (issue [#6](https://github.com/guillaume-nargeot/hpc-coveralls/issues/6))
   - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
   - :white_check_mark: test with   both GHC 7.4.2 and 7.6.3
 - 0.3
