@@ -10,6 +10,7 @@
   - :white_check_mark: introduce a command line argument to specify a custom cabal executable name (issue [#8](https://github.com/guillaume-nargeot/hpc-coveralls/issues/8))
   - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
 - 0.3
+  - improve stdout/stderr handling in `run-cabal-test`
   - make hpc-coveralls work with GHC versions 7.4.2 and 7.8.1
   - use https://github.com/hvr/multi-ghc-travis for [hpc-coveralls-testing2](https://github.com/guillaume-nargeot/hpc-coveralls-testing2)
   - add options for (non-)verbose output, etc.
