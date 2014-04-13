@@ -8,9 +8,9 @@
   - :white_check_mark: ntroduce a command line argument to exclude files located under a given folder from the coverage report (issue [#6](https://github.com/guillaume-nargeot/hpc-coveralls/issues/6))
   - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
   - :white_check_mark: introduce a command line argument to specify a custom cabal executable name (issue [#8](https://github.com/guillaume-nargeot/hpc-coveralls/issues/8))
-  - :white_check_mark: test with   both GHC 7.4.2 and 7.6.3
-  - use https://github.com/hvr/multi-ghc-travis
+  - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
 - 0.3
+  - use https://github.com/hvr/multi-ghc-travis for [hpc-coveralls-testing2](https://github.com/guillaume-nargeot/hpc-coveralls-testing2)
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
   - prevent double compilation (use hpc-coveralls dependency for test suite)
