@@ -1,13 +1,13 @@
 - no-version:
   - Update description to suggest installing a fixed version (ex.: `cabal install hpc-coveralls-0.1.2`) as there might be breaking changes in the future.
 - 0.2
-  - :white_check_mark: parse and display response from coveralls.io
   - :white_check_mark: add CHANGELOG.md
   - :white_check_mark: additional CI services support (issue [#1](https://github.com/guillaume-nargeot/hpc-coveralls/issues/1))
   - :white_check_mark: bug fix for mix file discovery (issue [#5](https://github.com/guillaume-nargeot/hpc-coveralls/pull/5))
   - :white_check_mark: introduce a command line argument to exclude files located under a given folder from the coverage report (issue [#6](https://github.com/guillaume-nargeot/hpc-coveralls/issues/6))
   - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
   - :white_check_mark: introduce a command line argument to specify a custom cabal executable name (issue [#8](https://github.com/guillaume-nargeot/hpc-coveralls/issues/8))
+  - :white_check_mark: parse and display response from coveralls.io (issue [#9](https://github.com/guillaume-nargeot/hpc-coveralls/issues/9))
   - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
 - 0.3
   - improve stdout/stderr handling in `run-cabal-test`
