@@ -10,6 +10,7 @@
   - :white_check_mark: parse and display response from coveralls.io (issue [#9](https://github.com/guillaume-nargeot/hpc-coveralls/issues/9))
   - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
 - 0.3
+  - add step in Travis config to confirm the generated source-distribution can installed
   - improve stdout/stderr handling in `run-cabal-test`
   - make hpc-coveralls work with GHC versions 7.4.2 and 7.8.1
   - use https://github.com/hvr/multi-ghc-travis for [hpc-coveralls-testing2](https://github.com/guillaume-nargeot/hpc-coveralls-testing2)
