@@ -11,7 +11,7 @@
   - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
 - 0.3
   - :white_check_mark: add step in Travis config to confirm the generated source-distribution can installed (issue [#10](https://github.com/guillaume-nargeot/hpc-coveralls/issues/10))
-  - prevent double compilation (use hpc-coveralls dependency for test suite) (issue [#11](https://github.com/guillaume-nargeot/hpc-coveralls/issues/11))
+  - :white_check_mark: prevent double compilation (use hpc-coveralls dependency for test suite) (issue [#11](https://github.com/guillaume-nargeot/hpc-coveralls/issues/11))
   - improve stdout/stderr handling in `run-cabal-test`
   - make hpc-coveralls work with GHC versions 7.4.2 and 7.8.1
   - use https://github.com/hvr/multi-ghc-travis for [hpc-coveralls-testing2](https://github.com/guillaume-nargeot/hpc-coveralls-testing2)
