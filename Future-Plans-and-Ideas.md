@@ -15,7 +15,7 @@
   - :white_check_mark: concurrently process `cabal test` stdout and stderr in `run-cabal-test` (issue [#12](https://github.com/guillaume-nargeot/hpc-coveralls/issues/12))
   - :white_check_mark: make hpc-coveralls work with GHC version 7.8.2
 - 0.x
-  - use https://github.com/hvr/multi-ghc-travis for [hpc-coveralls-testing2](https://github.com/guillaume-nargeot/hpc-coveralls-testing2)
+  - add support for setting multiple test suite and mix their coverage
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
   - check if possible to restrict export while still being able to test non-exported functions
