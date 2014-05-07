@@ -13,9 +13,9 @@
   - :white_check_mark: add step in Travis config to confirm the generated source-distribution can installed (issue [#10](https://github.com/guillaume-nargeot/hpc-coveralls/issues/10))
   - :white_check_mark: prevent double compilation (use hpc-coveralls dependency for test suite) (issue [#11](https://github.com/guillaume-nargeot/hpc-coveralls/issues/11))
   - :white_check_mark: concurrently process `cabal test` stdout and stderr in `run-cabal-test` (issue [#12](https://github.com/guillaume-nargeot/hpc-coveralls/issues/12))
-  - :white_check_mark: make hpc-coveralls work with GHC version 7.8.2
+  - :white_check_mark: make hpc-coveralls work with GHC version 7.8.2 (issue [#13](https://github.com/guillaume-nargeot/hpc-coveralls/issues/13))
 - 0.x
-  - add support for setting multiple test suite and mix their coverage
+  - add support for setting multiple test suite and mix their coverage (issue [#14](https://github.com/guillaume-nargeot/hpc-coveralls/issues/14))
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
   - check if possible to restrict export while still being able to test non-exported functions
