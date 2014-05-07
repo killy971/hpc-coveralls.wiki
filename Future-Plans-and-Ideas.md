@@ -18,6 +18,7 @@
   - add support for setting multiple test suite and mix their coverage (issue [#14](https://github.com/guillaume-nargeot/hpc-coveralls/issues/14))
   - create new testing repo which would cover the following versions: master, develop, hackage
   - add support for different modes in which Partial line coverage would be interpreted as either covered or not covered (`1` or `0`) on coveralls
+  - add link to projects using hpc-coveralls for example reference
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
   - check if possible to restrict export while still being able to test non-exported functions
