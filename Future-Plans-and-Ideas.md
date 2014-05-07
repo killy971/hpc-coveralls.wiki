@@ -1,6 +1,6 @@
 - no-version:
   - Update description to suggest installing a fixed version (ex.: `cabal install hpc-coveralls-0.1.2`) as there might be breaking changes in the future.
-- [0.2](http://hackage.haskell.org/package/hpc-coveralls-0.2.1) (released)
+- [0.2.1](http://hackage.haskell.org/package/hpc-coveralls-0.2.1) (released)
   - :white_check_mark: add CHANGELOG.md
   - :white_check_mark: additional CI services support (issue [#1](https://github.com/guillaume-nargeot/hpc-coveralls/issues/1))
   - :white_check_mark: bug fix for mix file discovery (issue [#5](https://github.com/guillaume-nargeot/hpc-coveralls/pull/5))
