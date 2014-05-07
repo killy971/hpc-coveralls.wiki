@@ -1,24 +1,9 @@
-- no-version:
-  - Update description to suggest installing a fixed version (ex.: `cabal install hpc-coveralls-0.1.2`) as there might be breaking changes in the future.
-- [0.2.1](http://hackage.haskell.org/package/hpc-coveralls-0.2.1) (released)
-  - :white_check_mark: add CHANGELOG.md
-  - :white_check_mark: additional CI services support (issue [#1](https://github.com/guillaume-nargeot/hpc-coveralls/issues/1))
-  - :white_check_mark: bug fix for mix file discovery (issue [#5](https://github.com/guillaume-nargeot/hpc-coveralls/pull/5))
-  - :white_check_mark: introduce a command line argument to exclude files located under a given folder from the coverage report (issue [#6](https://github.com/guillaume-nargeot/hpc-coveralls/issues/6))
-  - :white_check_mark: return with non-zero exit code when the tix file is not found (issue [#7](https://github.com/guillaume-nargeot/hpc-coveralls/issues/7))
-  - :white_check_mark: introduce a command line argument to specify a custom cabal executable name (issue [#8](https://github.com/guillaume-nargeot/hpc-coveralls/issues/8))
-  - :white_check_mark: parse and display response from coveralls.io (issue [#9](https://github.com/guillaume-nargeot/hpc-coveralls/issues/9))
-  - :white_check_mark: test with both GHC 7.4.2 and 7.6.3
-- 0.2.2
-  - :white_check_mark: add step in Travis config to confirm the generated source-distribution can installed (issue [#10](https://github.com/guillaume-nargeot/hpc-coveralls/issues/10))
-  - :white_check_mark: prevent double compilation (use hpc-coveralls dependency for test suite) (issue [#11](https://github.com/guillaume-nargeot/hpc-coveralls/issues/11))
-  - :white_check_mark: concurrently process `cabal test` stdout and stderr in `run-cabal-test` (issue [#12](https://github.com/guillaume-nargeot/hpc-coveralls/issues/12))
-  - :white_check_mark: make hpc-coveralls work with GHC version 7.8.2 (issue [#13](https://github.com/guillaume-nargeot/hpc-coveralls/issues/13))
-- 0.x
+- 0.2.3
   - add support for setting multiple test suite and mix their coverage (issue [#14](https://github.com/guillaume-nargeot/hpc-coveralls/issues/14))
   - create new testing repo which would cover the following versions: master, develop, hackage
   - add support for different modes in which Partial line coverage would be interpreted as either covered or not covered (`1` or `0`) on coveralls
   - add link to projects using hpc-coveralls for example reference
+- 0.x
   - add options for (non-)verbose output, etc.
   - test with QuickCheck
   - check if possible to restrict export while still being able to test non-exported functions
