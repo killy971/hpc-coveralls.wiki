@@ -1,6 +1,6 @@
 - 0.3.0
-  - add support for setting multiple test suite and mix their coverage (issue [#14](https://github.com/guillaume-nargeot/hpc-coveralls/issues/14))
-  - process --exclude-dir value as a string prefix instead of a regex (issue [#16](https://github.com/guillaume-nargeot/hpc-coveralls/issues/16))
+  - :white_check_mark: add support for setting multiple test suite and mix their coverage (issue [#14](https://github.com/guillaume-nargeot/hpc-coveralls/issues/14))
+  - :white_check_mark: process --exclude-dir value as a string prefix instead of a regex (issue [#16](https://github.com/guillaume-nargeot/hpc-coveralls/issues/16))
 - 0.4.x
   - create new testing repo which would cover the following versions: master, develop, hackage
   - add support for different modes in which Partial line coverage would be interpreted as either covered or not covered (`1` or `0`) on coveralls
