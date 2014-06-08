@@ -1,12 +1,11 @@
-- 0.4.x
-  - :white_check_mark: add support for different coverage data conversion modes (issue [#15](https://github.com/guillaume-nargeot/hpc-coveralls/issues/15))
-  - add flag to prevent from sending the report (issue [#17](https://github.com/guillaume-nargeot/hpc-coveralls/issues/17))
+- 0.5.0
+  - :white_check_mark: Mark "otherwise" as fully covered (issue [#15](https://github.com/guillaume-nargeot/hpc-coveralls/issues/15))
 - 0.x
   - create new testing repo which would cover the following versions: master, develop, hackage
   - add link to projects using hpc-coveralls for example reference
-  - add options for (non-)verbose output, etc.
   - test with QuickCheck
-  - check if possible to restrict export while still being able to test non-exported functions
+  - use fast string implementation when manipulating source code
+  - add options for (non-)verbose output, etc.
   - add support for configuration via a `.hpc-coveralls.yml` file
   - improve hackage documentation format
   - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
