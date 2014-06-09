@@ -1,5 +1,3 @@
-- 0.5.0
-  - :white_check_mark: Mark "otherwise" as fully covered (issue [#15](https://github.com/guillaume-nargeot/hpc-coveralls/issues/15))
 - 0.x
   - create new testing repo which would cover the following versions: master, develop, hackage
   - add link to projects using hpc-coveralls for example reference
