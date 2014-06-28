@@ -13,9 +13,12 @@ Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
 
-Unverified:
+Disabled:
 
 - [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
+
+Unverified:
+
 - [lambda-llama/bitset](https://github.com/lambda-llama/bitset)
 - [lambda-llama/timeout](https://github.com/lambda-llama/timeout)
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
