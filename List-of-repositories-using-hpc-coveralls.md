@@ -10,6 +10,7 @@ Repository Name | Build Status | Code Coverage
 [fujimura/git-freq](https://github.com/fujimura/git-freq) | [![Build Status](http://img.shields.io/travis/fujimura/git-freq/master.svg)](https://travis-ci.org/fujimura/git-freq) | [![Coverage Status](http://img.shields.io/coveralls/fujimura/git-freq/master.svg)](https://coveralls.io/r/fujimura/git-freq?branch=master)
 [lambda-llama/bitset](https://github.com/lambda-llama/bitset) | [![Build Status](http://img.shields.io/travis/lambda-llama/bitset/master.svg)](https://travis-ci.org/lambda-llama/bitset) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/bitset/master.svg)](https://coveralls.io/r/lambda-llama/bitset?branch=master)
 [lambda-llama/timeout](https://github.com/lambda-llama/timeout) | [![Build Status](http://img.shields.io/travis/lambda-llama/timeout/master.svg)](https://travis-ci.org/lambda-llama/timeout) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/timeout/master.svg)](https://coveralls.io/r/lambda-llama/timeout?branch=master)
+[league/game2048](https://github.com/league/game2048) | [![Build Status](http://img.shields.io/travis/league/game2048/master.svg)](https://travis-ci.org/league/game2048) | [![Coverage Status](http://img.shields.io/coveralls/league/game2048/master.svg)](https://coveralls.io/r/league/game2048?branch=master)
 
 
 Not working properly:
@@ -24,7 +25,6 @@ Unverified:
 
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
-- [league/game2048](https://github.com/league/game2048)
 - [rglew/elephant](https://github.com/rglew/elephant)
 - [scotty-web/scotty](https://github.com/scotty-web/scotty)
 - [nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple)
