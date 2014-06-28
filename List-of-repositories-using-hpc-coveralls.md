@@ -26,5 +26,4 @@ Disabled:
 Unverified:
 
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
-- [rglew/elephant](https://github.com/rglew/elephant)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
