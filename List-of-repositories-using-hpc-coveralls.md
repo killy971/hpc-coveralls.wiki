@@ -3,17 +3,18 @@ Working properly:
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
 [guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell) | [![Build Status](http://img.shields.io/travis/guillaume-nargeot/project-euler-haskell/master.svg)](https://travis-ci.org/guillaume-nargeot/project-euler-haskell) | [![Coverage Status](http://img.shields.io/coveralls/guillaume-nargeot/project-euler-haskell/master.svg)](https://coveralls.io/r/guillaume-nargeot/project-euler-haskell?branch=master)
+[maoe/influxdb-haskell](https://github.com/maoe/influxdb-haskell) | [![Build Status](http://img.shields.io/travis/maoe/influxdb-haskell/master.svg)](https://travis-ci.org/maoe/influxdb-haskell) | [![Coverage Status](http://img.shields.io/coveralls/maoe/influxdb-haskell/master.svg)](https://coveralls.io/r/maoe/influxdb-haskell?branch=master)
+[maoe/lifted-async](https://github.com/maoe/lifted-async) | [![Build Status](http://img.shields.io/travis/maoe/lifted-async/master.svg)](https://travis-ci.org/maoe/lifted-async) | [![Coverage Status](http://img.shields.io/coveralls/maoe/lifted-async/master.svg)](https://coveralls.io/r/maoe/lifted-async?branch=master)
 [himura/twitter-types](https://github.com/himura/twitter-types) | [![Build Status](http://img.shields.io/travis/himura/twitter-types/master.svg)](https://travis-ci.org/himura/twitter-types) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-types/master.svg)](https://coveralls.io/r/himura/twitter-types?branch=master)
 [himura/twitter-conduit](https://github.com/himura/twitter-conduit) | [![Build Status](http://img.shields.io/travis/himura/twitter-conduit/master.svg)](https://travis-ci.org/himura/twitter-conduit) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-conduit/master.svg)](https://coveralls.io/r/himura/twitter-conduit?branch=master)
 [fujimura/git-freq](https://github.com/fujimura/git-freq) | [![Build Status](http://img.shields.io/travis/fujimura/git-freq/master.svg)](https://travis-ci.org/fujimura/git-freq) | [![Coverage Status](http://img.shields.io/coveralls/fujimura/git-freq/master.svg)](https://coveralls.io/r/fujimura/git-freq?branch=master)
-[maoe/lifted-async](https://github.com/maoe/lifted-async) | [![Build Status](http://img.shields.io/travis/maoe/lifted-async/master.svg)](https://travis-ci.org/maoe/lifted-async) | [![Coverage Status](http://img.shields.io/coveralls/maoe/lifted-async/master.svg)](https://coveralls.io/r/maoe/lifted-async?branch=master)
+
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
 
 Unverified:
 
-- [maoe/influxdb-haskell](https://github.com/maoe/influxdb-haskell)
 - [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
 - [lambda-llama/bitset](https://github.com/lambda-llama/bitset)
 - [lambda-llama/timeout](https://github.com/lambda-llama/timeout)
