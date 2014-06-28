@@ -1,2 +1,3 @@
 - [Future Plans and Ideas](https://github.com/guillaume-nargeot/hpc-coveralls/wiki/Future-Plans-and-Ideas)
+- [List of repositories using hpc-coveralls](https://github.com/guillaume-nargeot/hpc-coveralls/wiki/List-of-repositories-using-hpc-coveralls)
 - [Release-checklist](https://github.com/guillaume-nargeot/hpc-coveralls/wiki/Release-checklist)
