@@ -1,9 +1,9 @@
-Working properly
+Working properly:
+- [guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell) [![Build Status](http://img.shields.io/travis/guillaume-nargeot/project-euler-haskell/master.svg)](https://travis-ci.org/guillaume-nargeot/project-euler-haskell) [![Coverage Status](http://img.shields.io/coveralls/guillaume-nargeot/project-euler-haskell/master.svg)](https://coveralls.io/r/guillaume-nargeot/project-euler-haskell?branch=master)
 
-Not working properly
+Not working properly:
 
-Unverified
-- [guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell)
+Unverified:
 - [himura/twitter-types](https://github.com/himura/twitter-types)
 - [himura/twitter-conduit](https://github.com/himura/twitter-conduit)
 - [fujimura/git-freq](https://github.com/fujimura/git-freq)
