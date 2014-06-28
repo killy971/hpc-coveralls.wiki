@@ -11,8 +11,7 @@ Repository Name | Build Status | Code Coverage
 [lambda-llama/bitset](https://github.com/lambda-llama/bitset) | [![Build Status](http://img.shields.io/travis/lambda-llama/bitset/master.svg?style=flat)](https://travis-ci.org/lambda-llama/bitset) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/bitset/master.svg?style=flat)](https://coveralls.io/r/lambda-llama/bitset?branch=master)
 [lambda-llama/timeout](https://github.com/lambda-llama/timeout) | [![Build Status](http://img.shields.io/travis/lambda-llama/timeout/master.svg?style=flat)](https://travis-ci.org/lambda-llama/timeout) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/timeout/master.svg?style=flat)](https://coveralls.io/r/lambda-llama/timeout?branch=master)
 [league/game2048](https://github.com/league/game2048) | [![Build Status](http://img.shields.io/travis/league/game2048/master.svg?style=flat)](https://travis-ci.org/league/game2048) | [![Coverage Status](http://img.shields.io/coveralls/league/game2048/master.svg?style=flat)](https://coveralls.io/r/league/game2048?branch=master)
-
-
+[nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/sqlite-simple?branch=master)
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
@@ -27,7 +26,6 @@ Unverified:
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
 - [rglew/elephant](https://github.com/rglew/elephant)
 - [scotty-web/scotty](https://github.com/scotty-web/scotty)
-- [nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple)
 - [nurpax/snaplet-sqlite-simple](https://github.com/nurpax/snaplet-sqlite-simple)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
 - [moonKimura/mono-traversable-0.1.0.0](https://github.com/moonKimura/mono-traversable-0.1.0.0)
