@@ -1,4 +1,4 @@
-Working properly:
+Working properly (as of 2014-06-28):
 
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
@@ -14,16 +14,14 @@ Repository Name | Build Status | Code Coverage
 [nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/sqlite-simple?branch=master)
 [nurpax/snaplet-sqlite-simple](https://github.com/nurpax/snaplet-sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/snaplet-sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/snaplet-sqlite-simple?branch=master)
 [scotty-web/scotty](https://github.com/scotty-web/scotty) | [![Build Status](http://img.shields.io/travis/scotty-web/scotty/master.svg?style=flat)](https://travis-ci.org/scotty-web/scotty) | [![Coverage Status](http://img.shields.io/coveralls/scotty-web/scotty/master.svg?style=flat)](https://coveralls.io/r/scotty-web/scotty?branch=master)
+
+Currently Disabled:
+
+- [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
+
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
-
-Disabled:
-
-- [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
-
-Unverified:
-
-- [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
+- [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
