@@ -3,12 +3,13 @@ Working properly:
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
 [guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell) | [![Build Status](http://img.shields.io/travis/guillaume-nargeot/project-euler-haskell/master.svg)](https://travis-ci.org/guillaume-nargeot/project-euler-haskell) | [![Coverage Status](http://img.shields.io/coveralls/guillaume-nargeot/project-euler-haskell/master.svg)](https://coveralls.io/r/guillaume-nargeot/project-euler-haskell?branch=master)
+[himura/twitter-types](https://github.com/himura/twitter-types) | [![Build Status](http://img.shields.io/travis/himura/twitter-types/master.svg)](https://travis-ci.org/himura/twitter-types) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-types/master.svg)](https://coveralls.io/r/himura/twitter-types?branch=master)
+[himura/twitter-conduit](https://github.com/himura/twitter-conduit) | [![Build Status](http://img.shields.io/travis/himura/twitter-conduit/master.svg)](https://travis-ci.org/himura/twitter-conduit) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-conduit/master.svg)](https://coveralls.io/r/himura/twitter-conduit?branch=master)
 
 Not working properly:
 
 Unverified:
-- [himura/twitter-types](https://github.com/himura/twitter-types)
-- [himura/twitter-conduit](https://github.com/himura/twitter-conduit)
+
 - [fujimura/git-freq](https://github.com/fujimura/git-freq)
 - [fujimura/hi](https://github.com/fujimura/hi)
 - [maoe/lifted-async](https://github.com/maoe/lifted-async)
