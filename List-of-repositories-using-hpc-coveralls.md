@@ -8,7 +8,7 @@ Repository Name | Build Status | Code Coverage
 [himura/twitter-types](https://github.com/himura/twitter-types) | [![Build Status](http://img.shields.io/travis/himura/twitter-types/master.svg)](https://travis-ci.org/himura/twitter-types) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-types/master.svg)](https://coveralls.io/r/himura/twitter-types?branch=master)
 [himura/twitter-conduit](https://github.com/himura/twitter-conduit) | [![Build Status](http://img.shields.io/travis/himura/twitter-conduit/master.svg)](https://travis-ci.org/himura/twitter-conduit) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-conduit/master.svg)](https://coveralls.io/r/himura/twitter-conduit?branch=master)
 [fujimura/git-freq](https://github.com/fujimura/git-freq) | [![Build Status](http://img.shields.io/travis/fujimura/git-freq/master.svg)](https://travis-ci.org/fujimura/git-freq) | [![Coverage Status](http://img.shields.io/coveralls/fujimura/git-freq/master.svg)](https://coveralls.io/r/fujimura/git-freq?branch=master)
-
+[lambda-llama/bitset](https://github.com/lambda-llama/bitset) | [![Build Status](http://img.shields.io/travis/lambda-llama/bitset/master.svg)](https://travis-ci.org/lambda-llama/bitset) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/bitset/master.svg)](https://coveralls.io/r/lambda-llama/bitset?branch=master)
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
@@ -19,7 +19,6 @@ Disabled:
 
 Unverified:
 
-- [lambda-llama/bitset](https://github.com/lambda-llama/bitset)
 - [lambda-llama/timeout](https://github.com/lambda-llama/timeout)
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
