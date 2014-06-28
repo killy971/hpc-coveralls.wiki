@@ -1,5 +1,8 @@
 Working properly:
-- [guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell) [![Build Status](http://img.shields.io/travis/guillaume-nargeot/project-euler-haskell/master.svg)](https://travis-ci.org/guillaume-nargeot/project-euler-haskell) [![Coverage Status](http://img.shields.io/coveralls/guillaume-nargeot/project-euler-haskell/master.svg)](https://coveralls.io/r/guillaume-nargeot/project-euler-haskell?branch=master)
+
+Repository Name | Build Status | Code Coverage
+--- | --- | ---
+[guillaume-nargeot/project-euler-haskell](https://github.com/guillaume-nargeot/project-euler-haskell) | [![Build Status](http://img.shields.io/travis/guillaume-nargeot/project-euler-haskell/master.svg)](https://travis-ci.org/guillaume-nargeot/project-euler-haskell) | [![Coverage Status](http://img.shields.io/coveralls/guillaume-nargeot/project-euler-haskell/master.svg)](https://coveralls.io/r/guillaume-nargeot/project-euler-haskell?branch=master)
 
 Not working properly:
 
