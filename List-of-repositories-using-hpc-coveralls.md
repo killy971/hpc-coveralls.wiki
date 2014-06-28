@@ -13,7 +13,7 @@ Repository Name | Build Status | Code Coverage
 [league/game2048](https://github.com/league/game2048) | [![Build Status](http://img.shields.io/travis/league/game2048/master.svg?style=flat)](https://travis-ci.org/league/game2048) | [![Coverage Status](http://img.shields.io/coveralls/league/game2048/master.svg?style=flat)](https://coveralls.io/r/league/game2048?branch=master)
 [nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/sqlite-simple?branch=master)
 [nurpax/snaplet-sqlite-simple](https://github.com/nurpax/snaplet-sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/snaplet-sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/snaplet-sqlite-simple?branch=master)
-
+[scotty-web/scotty](https://github.com/scotty-web/scotty) | [![Build Status](http://img.shields.io/travis/scotty-web/scotty/master.svg?style=flat)](https://travis-ci.org/scotty-web/scotty) | [![Coverage Status](http://img.shields.io/coveralls/scotty-web/scotty/master.svg?style=flat)](https://coveralls.io/r/scotty-web/scotty?branch=master)
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
@@ -27,7 +27,6 @@ Unverified:
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
 - [rglew/elephant](https://github.com/rglew/elephant)
-- [scotty-web/scotty](https://github.com/scotty-web/scotty)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
 - [moonKimura/mono-traversable-0.1.0.0](https://github.com/moonKimura/mono-traversable-0.1.0.0)
 - [moonKimura/conduit-1.0.8](https://github.com/moonKimura/conduit-1.0.8)
