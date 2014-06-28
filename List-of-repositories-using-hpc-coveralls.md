@@ -28,8 +28,3 @@ Unverified:
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
 - [rglew/elephant](https://github.com/rglew/elephant)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
-- [moonKimura/mono-traversable-0.1.0.0](https://github.com/moonKimura/mono-traversable-0.1.0.0)
-- [moonKimura/conduit-1.0.8](https://github.com/moonKimura/conduit-1.0.8)
-- [moonKimura/cipher-aes-0.2.6](https://github.com/moonKimura/cipher-aes-0.2.6)
-- [moonKimura/vector-0.10.9.1](https://github.com/moonKimura/vector-0.10.9.1)
-- [moonKimura/blaze-builder-conduit-1.0.0](https://github.com/moonKimura/blaze-builder-conduit-1.0.0)
