@@ -17,6 +17,7 @@ Repository Name | Build Status | Code Coverage
 Not working properly:
 
 - [fujimura/hi](https://github.com/fujimura/hi)
+- [potatosalad/cis194](https://github.com/potatosalad/cis194)
 
 Disabled:
 
@@ -24,7 +25,6 @@ Disabled:
 
 Unverified:
 
-- [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
 - [rglew/elephant](https://github.com/rglew/elephant)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
