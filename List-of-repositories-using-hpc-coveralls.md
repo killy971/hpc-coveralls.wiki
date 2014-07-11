@@ -14,6 +14,7 @@ Repository Name | Build Status | Code Coverage
 [nurpax/sqlite-simple](https://github.com/nurpax/sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/sqlite-simple?branch=master)
 [nurpax/snaplet-sqlite-simple](https://github.com/nurpax/snaplet-sqlite-simple) | [![Build Status](http://img.shields.io/travis/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://travis-ci.org/nurpax/snaplet-sqlite-simple) | [![Coverage Status](http://img.shields.io/coveralls/nurpax/snaplet-sqlite-simple/master.svg?style=flat)](https://coveralls.io/r/nurpax/snaplet-sqlite-simple?branch=master)
 [scotty-web/scotty](https://github.com/scotty-web/scotty) | [![Build Status](http://img.shields.io/travis/scotty-web/scotty/master.svg?style=flat)](https://travis-ci.org/scotty-web/scotty) | [![Coverage Status](http://img.shields.io/coveralls/scotty-web/scotty/master.svg?style=flat)](https://coveralls.io/r/scotty-web/scotty?branch=master)
+[paulkoerbitz/hsbci](https://github.com/paulkoerbitz/hsbci) | [![Build Status](http://img.shields.io/travis/paulkoerbitz/hsbci/master.svg?style=flat)](https://travis-ci.org/paulkoerbitz/hsbci) | [![Coverage Status](http://img.shields.io/coveralls/paulkoerbitz/hsbci/master.svg?style=flat)](https://coveralls.io/r/paulkoerbitz/hsbci?branch=master)
 
 Currently Disabled:
 
