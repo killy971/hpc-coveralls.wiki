@@ -1,4 +1,4 @@
-Working properly (as of 2014-07-27):
+Working properly (as of 2014-08-02):
 
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
