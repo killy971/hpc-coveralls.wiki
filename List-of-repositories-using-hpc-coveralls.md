@@ -29,3 +29,4 @@ Not working properly:
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
+- [jkozlowski/kdb-haskell](https://github.com/jkozlowski/kdb-haskell)
