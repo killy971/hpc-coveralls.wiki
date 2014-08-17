@@ -19,6 +19,7 @@ Repository Name | Build Status | Code Coverage
 [gree/haskell-prefork](https://github.com/gree/haskell-prefork) | [![Build Status](http://img.shields.io/travis/gree/haskell-prefork/master.svg?style=flat)](https://travis-ci.org/gree/haskell-prefork) | [![Coverage Status](http://img.shields.io/coveralls/gree/haskell-prefork/master.svg?style=flat)](https://coveralls.io/r/gree/haskell-prefork?branch=master)
 [wildsebastian/RoutingExperiments](https://github.com/wildsebastian/RoutingExperiments) | [![Build Status](http://img.shields.io/travis/wildsebastian/RoutingExperiments/master.svg?style=flat)](https://travis-ci.org/wildsebastian/RoutingExperiments) | [![Coverage Status](http://img.shields.io/coveralls/wildsebastian/RoutingExperiments/master.svg?style=flat)](https://coveralls.io/r/wildsebastian/RoutingExperiments?branch=master)
 [myfreeweb/gitson](https://github.com/myfreeweb/gitson) | [![Build Status](http://img.shields.io/travis/myfreeweb/gitson/master.svg?style=flat)](https://travis-ci.org/myfreeweb/gitson) | [![Coverage Status](http://img.shields.io/coveralls/myfreeweb/gitson/master.svg?style=flat)](https://coveralls.io/r/myfreeweb/gitson?branch=master)
+[myfreeweb/gitson](https://github.com/purescript/purescript) | [![Build Status](http://img.shields.io/travis/purescript/purescript/master.svg?style=flat)](https://travis-ci.org/purescript/purescript) | [![Coverage Status](http://img.shields.io/coveralls/purescript/purescript/master.svg?style=flat)](https://coveralls.io/r/purescript/purescript?branch=master)
 
 Currently Disabled:
 
