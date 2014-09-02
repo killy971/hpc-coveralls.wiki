@@ -22,6 +22,8 @@ Repository Name | Build Status | Code Coverage
 [purescript/purescript](https://github.com/purescript/purescript) | [![Build Status](http://img.shields.io/travis/purescript/purescript/master.svg?style=flat)](https://travis-ci.org/purescript/purescript) | [![Coverage Status](http://img.shields.io/coveralls/purescript/purescript/master.svg?style=flat)](https://coveralls.io/r/purescript/purescript?branch=master)
 [VoQn/ylang](https://github.com/VoQn/ylang) | [![Build Status](http://img.shields.io/travis/VoQn/ylang/master.svg?style=flat)](https://travis-ci.org/VoQn/ylang) | [![Coverage Status](http://img.shields.io/coveralls/VoQn/ylang/master.svg?style=flat)](https://coveralls.io/r/VoQn/ylang?branch=master)
 
+[adp-multi/adp-multi](https://github.com/adp-multi/adp-multi) | [![Build Status](http://img.shields.io/travis/adp-multi/adp-multi/master.svg?style=flat)](https://travis-ci.org/adp-multi/adp-multi) | [![Coverage Status](http://img.shields.io/coveralls/adp-multi/adp-multi/master.svg?style=flat)](https://coveralls.io/r/adp-multi/adp-multi?branch=master)
+
 Currently Disabled:
 
 - [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
