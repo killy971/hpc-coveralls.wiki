@@ -23,6 +23,7 @@ Repository Name | Build Status | Code Coverage
 [VoQn/ylang](https://github.com/VoQn/ylang) | [![Build Status](http://img.shields.io/travis/VoQn/ylang/master.svg?style=flat)](https://travis-ci.org/VoQn/ylang) | [![Coverage Status](http://img.shields.io/coveralls/VoQn/ylang/master.svg?style=flat)](https://coveralls.io/r/VoQn/ylang?branch=master)
 [adp-multi/adp-multi](https://github.com/adp-multi/adp-multi) | [![Build Status](http://img.shields.io/travis/adp-multi/adp-multi/master.svg?style=flat)](https://travis-ci.org/adp-multi/adp-multi) | [![Coverage Status](http://img.shields.io/coveralls/adp-multi/adp-multi/master.svg?style=flat)](https://coveralls.io/r/adp-multi/adp-multi?branch=master)
 [Soostone/retry](https://github.com/Soostone/retry) | [![Build Status](http://img.shields.io/travis/Soostone/retry/master.svg?style=flat)](https://travis-ci.org/Soostone/retry) | [![Coverage Status](http://img.shields.io/coveralls/Soostone/retry/master.svg?style=flat)](https://coveralls.io/r/Soostone/retry?branch=master)
+[jkozlowski/kdb-haskell](https://github.com/jkozlowski/kdb-haskell) | [![Build Status](http://img.shields.io/travis/jkozlowski/kdb-haskell/master.svg?style=flat)](https://travis-ci.org/jkozlowski/kdb-haskell) | [![Coverage Status](http://img.shields.io/coveralls/jkozlowski/kdb-haskell/master.svg?style=flat)](https://coveralls.io/r/jkozlowski/kdb-haskell?branch=master)
 
 Currently Disabled:
 
@@ -34,4 +35,3 @@ Not working properly:
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
-- [jkozlowski/kdb-haskell](https://github.com/jkozlowski/kdb-haskell)
