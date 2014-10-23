@@ -1,4 +1,4 @@
-Working properly (as of 2014-09-29):
+Working properly (as of 2014-10-23):
 
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
@@ -24,6 +24,7 @@ Repository Name | Build Status | Code Coverage
 [adp-multi/adp-multi](https://github.com/adp-multi/adp-multi) | [![Build Status](http://img.shields.io/travis/adp-multi/adp-multi/master.svg?style=flat)](https://travis-ci.org/adp-multi/adp-multi) | [![Coverage Status](http://img.shields.io/coveralls/adp-multi/adp-multi/master.svg?style=flat)](https://coveralls.io/r/adp-multi/adp-multi?branch=master)
 [Soostone/retry](https://github.com/Soostone/retry) | [![Build Status](http://img.shields.io/travis/Soostone/retry/master.svg?style=flat)](https://travis-ci.org/Soostone/retry) | [![Coverage Status](http://img.shields.io/coveralls/Soostone/retry/master.svg?style=flat)](https://coveralls.io/r/Soostone/retry?branch=master)
 [jkozlowski/kdb-haskell](https://github.com/jkozlowski/kdb-haskell) | [![Build Status](http://img.shields.io/travis/jkozlowski/kdb-haskell/master.svg?style=flat)](https://travis-ci.org/jkozlowski/kdb-haskell) | [![Coverage Status](http://img.shields.io/coveralls/jkozlowski/kdb-haskell/master.svg?style=flat)](https://coveralls.io/r/jkozlowski/kdb-haskell?branch=master)
+[VoQn/tapl-hs](https://github.com/VoQn/tapl-hs) | [![Build Status](http://img.shields.io/travis/VoQn/tapl-hs/master.svg?style=flat)](https://travis-ci.org/VoQn/tapl-hs) | [![Coverage Status](http://img.shields.io/coveralls/VoQn/tapl-hs/master.svg?style=flat)](https://coveralls.io/r/VoQn/tapl-hs?branch=master)
 
 Currently Disabled:
 
