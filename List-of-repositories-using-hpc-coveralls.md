@@ -28,6 +28,8 @@ Repository Name | Build Status | Code Coverage
 [Soostone/retry](https://github.com/Soostone/retry) | [![Build Status](http://img.shields.io/travis/Soostone/retry/master.svg?style=flat)](https://travis-ci.org/Soostone/retry) | [![Coverage Status](http://img.shields.io/coveralls/Soostone/retry/master.svg?style=flat)](https://coveralls.io/r/Soostone/retry?branch=master)
 [jkozlowski/kdb-haskell](https://github.com/jkozlowski/kdb-haskell) | [![Build Status](http://img.shields.io/travis/jkozlowski/kdb-haskell/master.svg?style=flat)](https://travis-ci.org/jkozlowski/kdb-haskell) | [![Coverage Status](http://img.shields.io/coveralls/jkozlowski/kdb-haskell/master.svg?style=flat)](https://coveralls.io/r/jkozlowski/kdb-haskell?branch=master)
 [yamadapc/butter-core](https://github.com/yamadapc/butter-core) | [![Build Status](http://img.shields.io/travis/yamadapc/butter-core/master.svg?style=flat)](https://travis-ci.org/yamadapc/butter-core) | [![Coverage Status](http://img.shields.io/coveralls/yamadapc/butter-core/master.svg?style=flat)](https://coveralls.io/r/yamadapc/butter-core?branch=master)
+[RossMeikleham/GPC](https://github.com/RossMeikleham/GPC) | [![Build Status](http://img.shields.io/travis/RossMeikleham/GPC/master.svg?style=flat)](https://travis-ci.org/RossMeikleham/GPC) | [![Coverage Status](http://img.shields.io/coveralls/RossMeikleham/GPC/master.svg?style=flat)](https://coveralls.io/r/RossMeikleham/GPC?branch=master)
+
 
 Currently Disabled:
 
