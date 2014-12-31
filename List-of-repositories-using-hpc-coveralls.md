@@ -1,4 +1,4 @@
-Working properly (as of 2014-11-19):
+Working properly (as of 2014-12-31):
 
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
@@ -30,8 +30,7 @@ Repository Name | Build Status | Code Coverage
 [yamadapc/butter-core](https://github.com/yamadapc/butter-core) | [![Build Status](http://img.shields.io/travis/yamadapc/butter-core/master.svg?style=flat)](https://travis-ci.org/yamadapc/butter-core) | [![Coverage Status](http://img.shields.io/coveralls/yamadapc/butter-core/master.svg?style=flat)](https://coveralls.io/r/yamadapc/butter-core?branch=master)
 [RossMeikleham/GPC](https://github.com/RossMeikleham/GPC) | [![Build Status](http://img.shields.io/travis/RossMeikleham/GPC/master.svg?style=flat)](https://travis-ci.org/RossMeikleham/GPC) | [![Coverage Status](http://img.shields.io/coveralls/RossMeikleham/GPC/master.svg?style=flat)](https://coveralls.io/r/RossMeikleham/GPC?branch=master)
 [athanclark/urlpath](https://github.com/athanclark/urlpath) | [![Build Status](http://img.shields.io/travis/athanclark/urlpath/master.svg?style=flat)](https://travis-ci.org/athanclark/urlpath) | [![Coverage Status](http://img.shields.io/coveralls/athanclark/urlpath/master.svg?style=flat)](https://coveralls.io/r/athanclark/urlpath?branch=master)
-
-
+[osa1/rho-torrent](https://github.com/osa1/rho-torrent) | [![Build Status](http://img.shields.io/travis/osa1/rho-torrent/master.svg?style=flat)](https://travis-ci.org/osa1/rho-torrent) | [![Coverage Status](http://img.shields.io/coveralls/osa1/rho-torrent/master.svg?style=flat)](https://coveralls.io/r/osa1/rho-torrent?branch=master)
 Currently Disabled:
 
 - [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
