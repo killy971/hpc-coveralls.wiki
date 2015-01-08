@@ -31,6 +31,10 @@ Repository Name | Build Status | Code Coverage
 [RossMeikleham/GPC](https://github.com/RossMeikleham/GPC) | [![Build Status](http://img.shields.io/travis/RossMeikleham/GPC/master.svg?style=flat)](https://travis-ci.org/RossMeikleham/GPC) | [![Coverage Status](http://img.shields.io/coveralls/RossMeikleham/GPC/master.svg?style=flat)](https://coveralls.io/r/RossMeikleham/GPC?branch=master)
 [athanclark/urlpath](https://github.com/athanclark/urlpath) | [![Build Status](http://img.shields.io/travis/athanclark/urlpath/master.svg?style=flat)](https://travis-ci.org/athanclark/urlpath) | [![Coverage Status](http://img.shields.io/coveralls/athanclark/urlpath/master.svg?style=flat)](https://coveralls.io/r/athanclark/urlpath?branch=master)
 [osa1/rho-torrent](https://github.com/osa1/rho-torrent) | [![Build Status](http://img.shields.io/travis/osa1/rho-torrent/master.svg?style=flat)](https://travis-ci.org/osa1/rho-torrent) | [![Coverage Status](http://img.shields.io/coveralls/osa1/rho-torrent/master.svg?style=flat)](https://coveralls.io/r/osa1/rho-torrent?branch=master)
+[junjihashimoto/hspec-server](https://github.com/junjihashimoto/hspec-server) | [![Build Status](http://img.shields.io/travis/junjihashimoto/hspec-server/master.svg?style=flat)](https://travis-ci.org/junjihashimoto/hspec-server) | [![Coverage Status](http://img.shields.io/coveralls/junjihashimoto/hspec-server/master.svg?style=flat)](https://coveralls.io/r/junjihashimoto/hspec-server?branch=master)
+[fpco/mutable-containers](https://github.com/fpco/mutable-containers) | [![Build Status](http://img.shields.io/travis/fpco/mutable-containers/master.svg?style=flat)](https://travis-ci.org/fpco/mutable-containers) | [![Coverage Status](http://img.shields.io/coveralls/fpco/mutable-containers/master.svg?style=flat)](https://coveralls.io/r/fpco/mutable-containers?branch=master)
+
+
 Currently Disabled:
 
 - [maoe/ghc-time-alloc-prof](https://github.com/maoe/ghc-time-alloc-prof)
