@@ -1,4 +1,4 @@
-Working properly (as of 2014-01-09):
+Working properly (as of 2014-01-16):
 
 Repository Name | Build Status | Code Coverage
 --- | --- | ---
@@ -34,6 +34,7 @@ Repository Name | Build Status | Code Coverage
 [junjihashimoto/hspec-server](https://github.com/junjihashimoto/hspec-server) | [![Build Status](http://img.shields.io/travis/junjihashimoto/hspec-server/master.svg?style=flat)](https://travis-ci.org/junjihashimoto/hspec-server) | [![Coverage Status](http://img.shields.io/coveralls/junjihashimoto/hspec-server/master.svg?style=flat)](https://coveralls.io/r/junjihashimoto/hspec-server?branch=master)
 [fpco/mutable-containers](https://github.com/fpco/mutable-containers) | [![Build Status](http://img.shields.io/travis/fpco/mutable-containers/master.svg?style=flat)](https://travis-ci.org/fpco/mutable-containers) | [![Coverage Status](http://img.shields.io/coveralls/fpco/mutable-containers/master.svg?style=flat)](https://coveralls.io/r/fpco/mutable-containers?branch=master)
 [notogawa/haiji](https://github.com/notogawa/haiji) | [![Build Status](http://img.shields.io/travis/notogawa/haiji/master.svg?style=flat)](https://travis-ci.org/notogawa/haiji) | [![Coverage Status](http://img.shields.io/coveralls/notogawa/haiji/master.svg?style=flat)](https://coveralls.io/r/notogawa/haiji?branch=master)
+[creichert/bencode](https://github.com/creichert/bencode) | [![Build Status](http://img.shields.io/travis/creichert/bencode/master.svg?style=flat)](https://travis-ci.org/creichert/bencode) | [![Coverage Status](http://img.shields.io/coveralls/creichert/bencode/master.svg?style=flat)](https://coveralls.io/r/creichert/bencode?branch=master)
 
 
 Currently Disabled:
