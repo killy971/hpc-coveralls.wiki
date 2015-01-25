@@ -8,6 +8,7 @@ Repository Name | Build Status | Code Coverage
 [himura/twitter-types](https://github.com/himura/twitter-types) | [![Build Status](http://img.shields.io/travis/himura/twitter-types/master.svg?style=flat)](https://travis-ci.org/himura/twitter-types) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-types/master.svg?style=flat)](https://coveralls.io/r/himura/twitter-types?branch=master)
 [himura/twitter-conduit](https://github.com/himura/twitter-conduit) | [![Build Status](http://img.shields.io/travis/himura/twitter-conduit/master.svg?style=flat)](https://travis-ci.org/himura/twitter-conduit) | [![Coverage Status](http://img.shields.io/coveralls/himura/twitter-conduit/master.svg?style=flat)](https://coveralls.io/r/himura/twitter-conduit?branch=master)
 [fujimura/git-freq](https://github.com/fujimura/git-freq) | [![Build Status](http://img.shields.io/travis/fujimura/git-freq/master.svg?style=flat)](https://travis-ci.org/fujimura/git-freq) | [![Coverage Status](http://img.shields.io/coveralls/fujimura/git-freq/master.svg?style=flat)](https://coveralls.io/r/fujimura/git-freq?branch=master)
+[fujimura/hi](https://github.com/fujimura/hi) | [![Build Status](http://img.shields.io/travis/fujimura/hi/master.svg?style=flat)](https://travis-ci.org/fujimura/hi) | [![Coverage Status](http://img.shields.io/coveralls/fujimura/hi/master.svg?style=flat)](https://coveralls.io/r/fujimura/hi?branch=master)
 [lambda-llama/bitset](https://github.com/lambda-llama/bitset) | [![Build Status](http://img.shields.io/travis/lambda-llama/bitset/master.svg?style=flat)](https://travis-ci.org/lambda-llama/bitset) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/bitset/master.svg?style=flat)](https://coveralls.io/r/lambda-llama/bitset?branch=master)
 [lambda-llama/timeout](https://github.com/lambda-llama/timeout) | [![Build Status](http://img.shields.io/travis/lambda-llama/timeout/master.svg?style=flat)](https://travis-ci.org/lambda-llama/timeout) | [![Coverage Status](http://img.shields.io/coveralls/lambda-llama/timeout/master.svg?style=flat)](https://coveralls.io/r/lambda-llama/timeout?branch=master)
 [league/game2048](https://github.com/league/game2048) | [![Build Status](http://img.shields.io/travis/league/game2048/master.svg?style=flat)](https://travis-ci.org/league/game2048) | [![Coverage Status](http://img.shields.io/coveralls/league/game2048/master.svg?style=flat)](https://coveralls.io/r/league/game2048?branch=master)
@@ -44,7 +45,6 @@ Currently Disabled:
 
 Not working properly:
 
-- [fujimura/hi](https://github.com/fujimura/hi)
 - [potatosalad/cis194](https://github.com/potatosalad/cis194)
 - [joelteon/melvin](https://github.com/joelteon/melvin)
 - [jkozlowski/thebook-haskell](https://github.com/jkozlowski/thebook-haskell)
