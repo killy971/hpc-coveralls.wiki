@@ -4,4 +4,4 @@
 - add support for configuration via a `.hpc-coveralls.yml` file
 - improve hackage documentation format
 - if coveralls.io adds support for partial line coverage, make the necessary changes to hpc-coveralls
-- release as [debian package](http://www.haskell.org/haskellwiki/Creating_Debian_packages_from_Cabal_package)
+- release as [debian package](http://www.haskell.org/haskellwiki/Creating_Debian_packages_from_Cabal_package), check [this repo](https://github.com/ddssff/debian-haskell)
