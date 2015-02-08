@@ -41,6 +41,7 @@ Repository Name | Build Status | Code Coverage
 [msakai/extended-reals](https://github.com/msakai/extended-reals) | [![Build Status](http://img.shields.io/travis/msakai/extended-reals/master.svg?style=flat)](https://travis-ci.org/msakai/extended-reals) | [![Coverage Status](http://img.shields.io/coveralls/msakai/extended-reals/master.svg?style=flat)](https://coveralls.io/r/msakai/extended-reals?branch=master)
 [msakai/data-interval](https://github.com/msakai/data-interval) | [![Build Status](http://img.shields.io/travis/msakai/data-interval/master.svg?style=flat)](https://travis-ci.org/msakai/data-interval) | [![Coverage Status](http://img.shields.io/coveralls/msakai/data-interval/master.svg?style=flat)](https://coveralls.io/r/msakai/data-interval?branch=master)
 [msakai/sign](https://github.com/msakai/sign) | [![Build Status](http://img.shields.io/travis/msakai/sign/master.svg?style=flat)](https://travis-ci.org/msakai/sign) | [![Coverage Status](http://img.shields.io/coveralls/msakai/sign/master.svg?style=flat)](https://coveralls.io/r/msakai/sign?branch=master)
+[utdemir/handsy](https://github.com/utdemir/handsy) | [![Build Status](http://img.shields.io/travis/utdemir/handsy/master.svg?style=flat)](https://travis-ci.org/utdemir/handsy) | [![Coverage Status](http://img.shields.io/coveralls/utdemir/handsy/master.svg?style=flat)](https://coveralls.io/r/utdemir/handsy?branch=master)
 
 
 Currently Disabled:
