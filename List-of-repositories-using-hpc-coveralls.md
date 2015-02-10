@@ -42,6 +42,7 @@ Repository Name | Build Status | Code Coverage
 [msakai/data-interval](https://github.com/msakai/data-interval) | [![Build Status](http://img.shields.io/travis/msakai/data-interval/master.svg?style=flat)](https://travis-ci.org/msakai/data-interval) | [![Coverage Status](http://img.shields.io/coveralls/msakai/data-interval/master.svg?style=flat)](https://coveralls.io/r/msakai/data-interval?branch=master)
 [msakai/sign](https://github.com/msakai/sign) | [![Build Status](http://img.shields.io/travis/msakai/sign/master.svg?style=flat)](https://travis-ci.org/msakai/sign) | [![Coverage Status](http://img.shields.io/coveralls/msakai/sign/master.svg?style=flat)](https://coveralls.io/r/msakai/sign?branch=master)
 [utdemir/handsy](https://github.com/utdemir/handsy) | [![Build Status](http://img.shields.io/travis/utdemir/handsy/master.svg?style=flat)](https://travis-ci.org/utdemir/handsy) | [![Coverage Status](http://img.shields.io/coveralls/utdemir/handsy/master.svg?style=flat)](https://coveralls.io/r/utdemir/handsy?branch=master)
+[yamadapc/haskell-olhovivo](https://github.com/yamadapc/haskell-olhovivo) | [![Build Status](http://img.shields.io/travis/yamadapc/haskell-olhovivo/master.svg?style=flat)](https://travis-ci.org/yamadapc/haskell-olhovivo) | [![Coverage Status](http://img.shields.io/coveralls/yamadapc/haskell-olhovivo/master.svg?style=flat)](https://coveralls.io/r/yamadapc/haskell-olhovivo?branch=master)
 
 
 Currently Disabled:
