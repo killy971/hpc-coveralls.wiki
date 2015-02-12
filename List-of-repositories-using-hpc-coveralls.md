@@ -43,6 +43,7 @@ Repository Name | Build Status | Code Coverage
 [msakai/sign](https://github.com/msakai/sign) | [![Build Status](http://img.shields.io/travis/msakai/sign/master.svg?style=flat)](https://travis-ci.org/msakai/sign) | [![Coverage Status](http://img.shields.io/coveralls/msakai/sign/master.svg?style=flat)](https://coveralls.io/r/msakai/sign?branch=master)
 [utdemir/handsy](https://github.com/utdemir/handsy) | [![Build Status](http://img.shields.io/travis/utdemir/handsy/master.svg?style=flat)](https://travis-ci.org/utdemir/handsy) | [![Coverage Status](http://img.shields.io/coveralls/utdemir/handsy/master.svg?style=flat)](https://coveralls.io/r/utdemir/handsy?branch=master)
 [yamadapc/haskell-olhovivo](https://github.com/yamadapc/haskell-olhovivo) | [![Build Status](http://img.shields.io/travis/yamadapc/haskell-olhovivo/master.svg?style=flat)](https://travis-ci.org/yamadapc/haskell-olhovivo) | [![Coverage Status](http://img.shields.io/coveralls/yamadapc/haskell-olhovivo/master.svg?style=flat)](https://coveralls.io/r/yamadapc/haskell-olhovivo?branch=master)
+[solatis/haskell-network-anonymous-i2p](https://github.com/solatis/haskell-network-anonymous-i2p) | [![Build Status](http://img.shields.io/travis/solatis/haskell-network-anonymous-i2p/master.svg?style=flat)](https://travis-ci.org/solatis/haskell-network-anonymous-i2p) | [![Coverage Status](http://img.shields.io/coveralls/solatis/haskell-network-anonymous-i2p/master.svg?style=flat)](https://coveralls.io/r/solatis/haskell-network-anonymous-i2p?branch=master)
 
 
 Currently Disabled:
