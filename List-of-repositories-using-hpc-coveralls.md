@@ -46,7 +46,7 @@ Repository Name | Build Status | Code Coverage
 [solatis/haskell-network-anonymous-i2p](https://github.com/solatis/haskell-network-anonymous-i2p) | [![Build Status](http://img.shields.io/travis/solatis/haskell-network-anonymous-i2p/master.svg?style=flat)](https://travis-ci.org/solatis/haskell-network-anonymous-i2p) | [![Coverage Status](http://img.shields.io/coveralls/solatis/haskell-network-anonymous-i2p/master.svg?style=flat)](https://coveralls.io/r/solatis/haskell-network-anonymous-i2p?branch=master)
 [solatis/haskell-network-attoparsec](https://github.com/solatis/haskell-network-attoparsec) | [![Build Status](http://img.shields.io/travis/solatis/haskell-network-attoparsec/master.svg?style=flat)](https://travis-ci.org/solatis/haskell-network-attoparsec) | [![Coverage Status](http://img.shields.io/coveralls/solatis/haskell-network-attoparsec/master.svg?style=flat)](https://coveralls.io/r/solatis/haskell-network-attoparsec?branch=master)
 [anchor/ceilometer-common](https://github.com/anchor/ceilometer-common) | [![Build Status](http://img.shields.io/travis/anchor/ceilometer-common/master.svg?style=flat)](https://travis-ci.org/anchor/ceilometer-common) | [![Coverage Status](http://img.shields.io/coveralls/anchor/ceilometer-common/master.svg?style=flat)](https://coveralls.io/r/anchor/ceilometer-common?branch=master)
-
+[plutonbrb/nero](https://github.com/plutonbrb/nero) | [![Build Status](http://img.shields.io/travis/plutonbrb/nero/master.svg?style=flat)](https://travis-ci.org/plutonbrb/nero) | [![Coverage Status](http://img.shields.io/coveralls/plutonbrb/nero/master.svg?style=flat)](https://coveralls.io/r/plutonbrb/nero?branch=master)
 
 
 Currently Disabled:
